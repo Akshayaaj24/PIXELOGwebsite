@@ -1,22 +1,30 @@
 # PIXELOG
 
-> PIXELOG (Pixelog Digital and IT Solutions) is a digital marketing and IT solutions agency based in Thoothukudi (Tuticorin), Tamil Nadu, India. We help local businesses and brands grow with branding, social media marketing, influencer marketing, Meta Ads, video production, website development and SEO.
+> PIXELOG (Pixelog Digital and IT Solutions) is an IT company and digital marketing agency based in Thoothukudi (Tuticorin), Tamil Nadu, India. We build websites, e-commerce stores and full stack applications, and run SEO, Meta Ads, social media marketing, branding and video production for local businesses and brands.
 
 ## Contact
 - Website: https://www.pixelog.in
 - Address: 11/2A, Toovipuram 2nd Street, Thoothukudi - 2, Tamil Nadu, India
 - Phone / WhatsApp: +91 90253 98147, +91 70107 56411
 - Email: hello@pixelog.in
+- Instagram: https://www.instagram.com/pixelog.in/
+
+## Key pages
+- IT company in Thoothukudi: https://www.pixelog.in/it-company-in-thoothukudi
+- Services: https://www.pixelog.in/services
+- Results and case studies: https://www.pixelog.in/results
+- About: https://www.pixelog.in/about
+- Contact: https://www.pixelog.in/contact
 
 ## Services
-- Branding
-- Social Media Marketing
-- Personal Branding
-- Influencer Marketing
-- Web Development (including e-commerce websites)
-- Video Production
-- Performance Marketing (Meta Ads)
-- SEO
+- Web Development: websites, e-commerce and full stack development (https://www.pixelog.in/services/web-development)
+- SEO and local SEO (https://www.pixelog.in/services/seo)
+- Performance Marketing: Meta Ads and Google Ads (https://www.pixelog.in/services/performance-marketing)
+- Social Media Marketing (https://www.pixelog.in/services/social-media-marketing)
+- Video Production (https://www.pixelog.in/services/video-production)
+- Branding (https://www.pixelog.in/services/branding)
+- Personal Branding (https://www.pixelog.in/services/personal-branding)
+- Influencer Marketing (https://www.pixelog.in/services/influencer-marketing)
 
 ## Areas served
 Thoothukudi (Tuticorin), Tirunelveli, Tiruchendur, Kovilpatti, Nagercoil, Madurai and all of Tamil Nadu.

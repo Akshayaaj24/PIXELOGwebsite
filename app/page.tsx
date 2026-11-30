@@ -28,7 +28,7 @@ export default function Home() {
       <section className="mx-auto grid max-w-[1400px] items-center gap-8 px-5 py-8 md:px-10 lg:min-h-[calc(100svh-4.75rem)] lg:grid-cols-[1.05fr_1fr] lg:gap-10 lg:py-6">
         <div className="text-center">
           <p className="inline-block rounded-full border border-line bg-white/80 px-5 py-2 text-xs font-bold uppercase tracking-[.2em] text-body">Digital creative Agency</p>
-          <h1 style={{ fontFamily: "var(--font-brand), var(--font-wordmark), system-ui, sans-serif" }} className="mt-6 select-none text-[clamp(2.4rem,13vw,5rem)] font-black uppercase leading-[.95] tracking-[-.05em] lg:text-[clamp(3rem,7.8vw,8rem)]">PIXELOG<span className="sr-only"> - Digital Marketing and IT Company in Thoothukudi (Tuticorin)</span></h1>
+          <h1 style={{ fontFamily: "var(--font-brand), var(--font-wordmark), system-ui, sans-serif" }} className="mt-6 select-none text-[clamp(2.4rem,13vw,5rem)] font-black uppercase leading-[.95] tracking-[-.05em] lg:text-[clamp(3rem,7.8vw,8rem)]">PIXELOG<span className="sr-only"> - IT Company and Digital Marketing Agency in Thoothukudi (Tuticorin)</span></h1>
           <p className="mt-6 text-xl text-body md:text-2xl lg:text-3xl">We build <span className="font-bold text-black underline decoration-4 underline-offset-8">brands that people crave</span> !!</p>
           <div className="mt-7 flex flex-wrap justify-center gap-2.5">
             <Link href="/contact" className="btn btn-hero btn-primary rounded-full">Get a strategic call</Link>

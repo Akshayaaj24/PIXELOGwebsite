@@ -214,3 +214,55 @@ The blog page was removed from the site. When you want a blog back, write these 
 - Week 1 to 2: site indexed, Google Business Profile live.
 - Month 1 to 3: the site starts to show for "PIXELOG" and "digital marketing Thoothukudi" searches.
 - Month 3 to 6: with reviews and regular posts, you can reach the top 3 map results for local searches. More competitive words ("best IT company") take longer.
+
+
+---
+
+# Round 2: Ranking for "IT company in Thoothukudi"
+
+## What changed in the code
+- **Home title:** `PIXELOG | IT Company & Digital Marketing in Thoothukudi`. All the other page titles now lead with the service and the city (see the table below). They are set in `app/layout.tsx`, the `page.tsx` of each route, and `seoTitles` in `lib/site.ts`.
+- **New page:** `/it-company-in-thoothukudi`. This is the page that targets "IT company in Thoothukudi" and "IT company in Tuticorin". It has services, proof (the two case studies), areas served and 5 FAQs with FAQ markup. It is in the sitemap and linked from the footer.
+- **Structured data:** the business now has alternate names, contact points (phone, email, English and Tamil), a Google Maps link, your Instagram page as `sameAs`, and a longer `knowsAbout` list. Service pages carry `serviceType` and the search-style service name.
+- **Home heading:** the home H1 reads "PIXELOG - IT Company and Digital Marketing Agency in Thoothukudi (Tuticorin)" for search engines and screen readers. It is not shown on screen.
+- **`llms.txt`:** rewritten with the IT company wording, key page links and Instagram.
+- **Security headers and `poweredByHeader: false`** added in `next.config.ts`.
+
+## Page titles and descriptions
+| Page | Title (the " | PIXELOG" suffix is added) |
+|---|---|
+| Home | PIXELOG \| IT Company & Digital Marketing in Thoothukudi |
+| IT company page | IT Company in Thoothukudi: Websites, SEO, Marketing |
+| Services | IT Services and Digital Marketing in Thoothukudi |
+| Web development | Website Development Company in Thoothukudi |
+| SEO | SEO Company in Thoothukudi (Tuticorin) |
+| Social media | Social Media Marketing Agency in Thoothukudi |
+| Video | Video Production Company in Thoothukudi |
+| Branding | Branding Agency in Thoothukudi (Tuticorin) |
+| Meta Ads | Meta Ads and Performance Marketing, Thoothukudi |
+| About | About PIXELOG: IT Company in Thoothukudi |
+| Contact | Contact PIXELOG: IT Company in Thoothukudi |
+| Results | Our Work: Websites, Videos and Ads, Thoothukudi |
+
+## What moves rankings most, and only you can do it (in this order)
+1. **Google Business Profile** (the biggest factor for "near me" and map results).
+   - Create or claim it at business.google.com. Name: PIXELOG. Category: *Software company* (primary), with *Website designer*, *Internet marketing service* and *Video production service* as secondary.
+   - Use the exact same address and phone as the website: 11/2A, Toovipuram 2nd Street, Thoothukudi - 2, and +91 90253 98147.
+   - Add the website `https://www.pixelog.in`, your Services, a description (use the home description), photos of the office and team, and posts every week.
+   - Verify it (video or postcard).
+2. **Reviews.** Ask each happy client (Shri Sai, Sudha, Vetrivel and others) for a Google review with their real experience. Aim for 10+ reviews in the first month, then keep adding. Reply to every review. Never buy reviews.
+3. **Google Search Console.**
+   - Add `https://www.pixelog.in` as a property and verify it (the DNS or HTML tag method).
+   - Submit `https://www.pixelog.in/sitemap.xml`.
+   - Request indexing for `/`, `/it-company-in-thoothukudi`, `/services` and `/contact`.
+4. **Exact map pin.** Right-click your office in Google Maps, copy the coordinates and put them in `geo` in `lib/site.ts`. The current values are approximate.
+5. **Same name, address and phone everywhere** (called NAP). Add PIXELOG to Justdial, Sulekha, IndiaMART, Clutch, LinkedIn company page, Facebook page and Instagram bio, all with the identical details and a link to the website.
+6. **Backlinks from local sources.** Ask clients to link to your site from theirs ("Website by PIXELOG"). Get listed in Thoothukudi business associations and local directories.
+7. **Old site redirects.** If the old pixelog.in had other URLs that were indexed, send them to me and I will add 301 redirects so no ranking is lost.
+
+## Keep doing
+- Add a new case study or a short helpful post each month. Fresh, real content is what lifts rankings over time.
+- Keep the website fast. Compress images and videos before adding them.
+- Check Search Console every month for errors and the search terms people use.
+
+*A realistic note: ranking first for "best IT company in Thoothukudi" is competitive and depends on Google Business Profile, reviews and links more than on the website code. The website is now set up correctly. Expect movement over 2 to 4 months once the profile and reviews are in place.*

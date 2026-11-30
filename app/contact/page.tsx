@@ -3,7 +3,7 @@ import { Reveal } from "@/components/Reveal";
 import { JsonLd, breadcrumbs } from "@/lib/jsonld";
 import { meta } from "@/lib/page";
 import { site } from "@/lib/site";
-export const metadata = meta("Contact Digital Marketing Agency in Thoothukudi", "Call, WhatsApp or email PIXELOG, 11/2A Toovipuram 2nd Street, Thoothukudi. Tell us about your project and we will reply with next steps.", "/contact");
+export const metadata = meta("Contact PIXELOG: IT Company in Thoothukudi", "Call, WhatsApp or email PIXELOG, an IT company and digital marketing agency in Thoothukudi. Tell us your project and we will reply with next steps.", "/contact");
 export default function Contact() {
   return (
     <div className="mx-auto grid max-w-[1600px] gap-12 px-5 py-16 md:px-10 lg:grid-cols-2 lg:py-24">

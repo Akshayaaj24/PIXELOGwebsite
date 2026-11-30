@@ -9,10 +9,13 @@ export const site = {
   // Approximate centre of Thoothukudi. For best local results replace with the exact pin from Google Maps (right-click your shop > copy coordinates).
   geo: { lat: 8.7642, lng: 78.1348 },
   areaServed: ["Thoothukudi", "Tuticorin", "Tirunelveli", "Tiruchendur", "Kovilpatti", "Nagercoil", "Madurai", "Tamil Nadu"],
-  tagline: "Digital marketing and IT solutions agency in Thoothukudi",
-  description: "PIXELOG is a digital marketing and IT solutions agency in Thoothukudi (Tuticorin), Tamil Nadu. We build brands with branding, social media marketing, Meta Ads, video production, website development and SEO.",
-  keywords: ["digital marketing agency in Thoothukudi", "IT company in Thoothukudi", "digital marketing company in Tuticorin", "web development company Thoothukudi", "SEO services Thoothukudi", "social media marketing Thoothukudi", "video production Thoothukudi", "Meta Ads agency Tamil Nadu", "branding agency Thoothukudi", "website designers in Tuticorin"],
+  tagline: "IT company and digital marketing agency in Thoothukudi",
+  description: "PIXELOG is an IT company and digital marketing agency in Thoothukudi (Tuticorin): website development, SEO, Meta Ads, branding and video production.",
+  keywords: ["IT company in Thoothukudi", "best IT company in Thoothukudi", "IT company in Tuticorin", "IT solutions Thoothukudi", "software company in Thoothukudi", "website development company in Thoothukudi", "web design company in Tuticorin", "e-commerce website development Thoothukudi", "full stack development Thoothukudi", "digital marketing agency in Thoothukudi", "digital marketing company in Tuticorin", "SEO company in Thoothukudi", "SEO services Tuticorin", "social media marketing Thoothukudi", "Meta Ads agency Thoothukudi", "video production company Thoothukudi", "branding agency Thoothukudi", "influencer marketing Thoothukudi", "digital marketing agency near me", "PIXELOG"],
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.pixelog.in",
+  // Google Form for internship applications. Set NEXT_PUBLIC_INTERNSHIP_FORM to override. All Apply buttons on /internship open this form.
+  internshipForm: process.env.NEXT_PUBLIC_INTERNSHIP_FORM || "https://docs.google.com/forms/d/e/1FAIpQLSdWXvouVEZrDWIGomdnA-5zfB_vaDGZ2VHmej-xSyxuuwBQBA/viewform",
+  maps: "https://www.google.com/maps/search/?api=1&query=PIXELOG+11%2F2A+Toovipuram+2nd+Street+Thoothukudi",
   instagram: "https://www.instagram.com/pixelog.in/",
   email: "hello@pixelog.in",
   phone: "+91 90253 98147",
@@ -42,3 +45,15 @@ export const services: Service[] = raw.map(([slug, title, blurb, problems, inclu
     { q: `Do you offer ${title.toLowerCase()} for businesses in Thoothukudi?`, a: "Yes. PIXELOG is based in Thoothukudi (Tuticorin), and we work with local businesses and brands across Tamil Nadu, in person or online." },
   ],
 }));
+
+// Page titles written for search: each leads with the service and the city. The visible page headings stay as they are.
+export const seoTitles: Record<string, string> = {
+  "branding": "Branding Agency in Thoothukudi (Tuticorin)",
+  "social-media-marketing": "Social Media Marketing Agency in Thoothukudi",
+  "personal-branding": "Personal Branding Services in Thoothukudi",
+  "influencer-marketing": "Influencer Marketing Agency in Thoothukudi",
+  "web-development": "Website Development Company in Thoothukudi",
+  "video-production": "Video Production Company in Thoothukudi",
+  "performance-marketing": "Meta Ads and Performance Marketing, Thoothukudi",
+  "seo": "SEO Company in Thoothukudi (Tuticorin)",
+};

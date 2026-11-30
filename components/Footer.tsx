@@ -3,7 +3,7 @@ import Image from "next/image";
 import { site, services } from "@/lib/site";
 // Placeholder values in lib/site.ts start with "[" and stay hidden until you replace them with real details.
 const real = (v: string) => !v.startsWith("[");
-const company: [string, string][] = [["Home", "/"], ["About", "/about"], ["Our Services", "/services"], ["Our Results", "/results"], ["Clients", "/clients"], ["Testimonials", "/testimonials"], ["Contact", "/contact"]];
+const company: [string, string][] = [["Home", "/"], ["About", "/about"], ["Our Services", "/services"], ["IT Company in Thoothukudi", "/it-company-in-thoothukudi"], ["Internship", "/internship"], ["Our Results", "/results"], ["Clients", "/clients"], ["Testimonials", "/testimonials"], ["Contact", "/contact"]];
 const head = "text-xs font-bold uppercase tracking-[.18em] text-white/50";
 const link = "text-[15px] text-white/80 transition-colors hover:text-white";
 export function Footer() {

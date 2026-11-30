@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 import { ServiceStack } from "@/components/ServiceStack";
 import { QuoteBar } from "@/components/QuoteBar";
 import { meta } from "@/lib/page";
-export const metadata = meta("Digital Marketing Services in Thoothukudi", "Branding, social media marketing, influencer marketing, website development, video production, Meta Ads and SEO services in Thoothukudi (Tuticorin) and across Tamil Nadu.", "/services");
+export const metadata = meta("IT Services and Digital Marketing in Thoothukudi", "Website development, SEO, Meta Ads, branding, social media, influencer marketing and video production in Thoothukudi (Tuticorin) and across Tamil Nadu.", "/services");
 export default function Services() {
   return (<>
     <JsonLd data={breadcrumbs(site.url, [{ name: "Home", path: "/" }, { name: "Services", path: "/services" }])} />
