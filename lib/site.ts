@@ -14,7 +14,7 @@ export const site = {
   keywords: ["IT company in Thoothukudi", "best IT company in Thoothukudi", "IT company in Tuticorin", "IT solutions Thoothukudi", "software company in Thoothukudi", "website development company in Thoothukudi", "web design company in Tuticorin", "e-commerce website development Thoothukudi", "full stack development Thoothukudi", "digital marketing agency in Thoothukudi", "digital marketing company in Tuticorin", "SEO company in Thoothukudi", "SEO services Tuticorin", "social media marketing Thoothukudi", "Meta Ads agency Thoothukudi", "video production company Thoothukudi", "branding agency Thoothukudi", "influencer marketing Thoothukudi", "digital marketing agency near me", "PIXELOG"],
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.pixelog.in",
   // Google Form for internship applications. Set NEXT_PUBLIC_INTERNSHIP_FORM to override. All Apply buttons on /internship open this form.
-  internshipForm: process.env.NEXT_PUBLIC_INTERNSHIP_FORM || "https://docs.google.com/forms/d/e/1FAIpQLSdWXvouVEZrDWIGomdnA-5zfB_vaDGZ2VHmej-xSyxuuwBQBA/viewform",
+  internshipForm: process.env.NEXT_PUBLIC_INTERNSHIP_FORM || "https://forms.gle/qCM5bhBEGTv4STubA",
   maps: "https://www.google.com/maps/search/?api=1&query=PIXELOG+11%2F2A+Toovipuram+2nd+Street+Thoothukudi",
   instagram: "https://www.instagram.com/pixelog.in/",
   email: "hello@pixelog.in",
