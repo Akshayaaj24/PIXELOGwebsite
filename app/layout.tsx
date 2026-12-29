@@ -34,6 +34,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable} ${wordmark.variable} ${menu.variable} ${brand.variable}`}>
+      <head>
+        {/* Google tag (container GTM-5WPPDD9X) */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5WPPDD9X" />
+        <script dangerouslySetInnerHTML={{ __html: "window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());" }} />
+      </head>
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">Skip to content</a>
         <JsonLd data={{

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { meta } from "@/lib/page";
 import { PageHero } from "@/components/PageHero";
-import { JsonLd } from "@/lib/jsonld";
+import { JsonLd, breadcrumbs } from "@/lib/jsonld";
 import { services, processSteps, seoTitles, site } from "@/lib/site";
 import { caseStudies } from "@/lib/caseStudies";
 
@@ -45,6 +45,7 @@ export default function ItCompany() {
         crumbs={[{ name: "IT Company in Thoothukudi", path }]}
         small
       />
+      <JsonLd data={breadcrumbs(site.url, [{ name: "Home", path: "/" }, { name: "IT Company in Thoothukudi", path }])} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "WebPage", "@id": `${site.url}${path}#page`, url: `${site.url}${path}`, name: "IT Company in Thoothukudi", about: { "@id": `${site.url}/#business` }, isPartOf: { "@id": `${site.url}/#website` }, inLanguage: "en-IN" }} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
       <div className="mx-auto max-w-[1600px] px-5 pb-20 md:px-10">

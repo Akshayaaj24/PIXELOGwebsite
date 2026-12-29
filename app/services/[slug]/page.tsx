@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd, breadcrumbs } from "@/lib/jsonld";
 import { services, processSteps, site, seoTitles } from "@/lib/site";
+import { meta } from "@/lib/page";
 export const dynamicParams = false;
 export const generateStaticParams = () => services.map(s => ({ slug: s.slug }));
 type P = { params: Promise<{ slug: string }> };
@@ -13,7 +14,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const url = `/services/${s.slug}`;
   const title = seoTitles[s.slug] ?? `${s.title} in Thoothukudi (Tuticorin)`;
   const description = `${s.blurb} By PIXELOG, an IT company in Thoothukudi, Tamil Nadu.`;
-  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url }, twitter: { title, description } };
+  return meta(title, description, url);
 }
 export default async function ServicePage({ params }: P) {
   const { slug } = await params;
@@ -25,7 +26,7 @@ export default async function ServicePage({ params }: P) {
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", name: seoTitles[s.slug] ?? s.title, serviceType: s.title, url: `${site.url}/services/${s.slug}`, description: s.blurb, provider: { "@id": `${site.url}/#business` }, areaServed: site.areaServed.map((n) => ({ "@type": "City", name: n })) }} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
       <nav aria-label="Breadcrumb" className="mb-10 text-sm text-muted"><Link href="/">Home</Link> / <Link href="/services">Services</Link> / <span aria-current="page">{s.title}</span></nav>
-      <h1 className="display">{s.title}</h1>
+      <h1 className="display">{s.title}<span className="sr-only"> in Thoothukudi (Tuticorin) by PIXELOG</span></h1>
       <p className="mt-8 max-w-xl text-lg text-body">{s.blurb}</p>
       <div className="mt-20 grid gap-16 md:grid-cols-2">
         <section><h2 className="h2 mb-6">Problems we solve</h2><ul className="space-y-3 border-t border-black pt-4 text-body">{s.problems.map(p => <li key={p}>{p}</li>)}</ul></section>
